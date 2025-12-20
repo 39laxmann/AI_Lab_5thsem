@@ -32,6 +32,7 @@
 # husband("Dasarath","Kaushalya").
 # husband("Dasarath","Kaikai").
 # husband("Dasarath","Sumitra").
+
 # son(A,C):-mother(C,A).
 # son(A,C):-husband(C,B),mother(B,A).
 # father(A,B):-husband(A,C),mother(C,B).
@@ -42,7 +43,7 @@
 
 # length([],0).
 # length([H|T], L):-
-#     length(T,L1),  % this is a comment
+#     length(T,L1),  
 #     L = L1 + 1.
 
 
